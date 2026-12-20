@@ -1,3 +1,6 @@
 it_vacancies_2024.csv
 
 iceberg_warehouse
+.venv7/
+hw7/batch.json
+hw7/__pycache__/

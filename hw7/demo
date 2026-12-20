@@ -1,0 +1,29 @@
+#!/bin/bash
+set -eo pipefail
+cd "$(dirname "$0")"
+export HW7_MANUAL=1 HW7_TABLE=regex_answers_manual
+export COMPOSE_PROJECT_NAME=vacancies7manual
+py=../.venv7/bin/python
+mkdir -p manual/logs
+case "$1" in
+  reset)
+    "$py" manual.py reset
+    exec ./demo up ;;
+  up)
+    docker compose -f manual.yaml up -d --wait
+    if [[ ! -f manual/batch.json ]]; then
+      "$py" prepare.py | tee manual/logs/prepare.log
+    fi
+    "$py" manual.py init ;;
+  decision|sink)
+    "$py" "$1.py" | tee -a "manual/logs/$1.log" ;;
+  producer)
+    "$py" manual.py check
+    "$py" producer.py | tee -a manual/logs/producer.log ;;
+  status) "$py" manual.py status ;;
+  verify)
+    "$py" verify.py | tee manual/logs/verify.log
+    "$py" audit.py | tee manual/logs/audit.log ;;
+  stop) docker compose -f manual.yaml stop ;;
+  *) echo "Usage: ./hw7/demo up|reset|sink|decision|producer|status|verify|stop"; exit 1 ;;
+esac

@@ -1,0 +1,8 @@
+snapshot=6165239158659320613
+input=150 rows=150 distinct=150
+missing=[] unexpected=[] duplicates=[]
+grade {'unknown': 68, 'junior': 8, 'senior': 30, 'middle': 33, 'lead': 11}
+work_format {'не указано': 19, 'удалённо': 76, 'гибрид': 26, 'офис': 29}
+producer 150 OK
+decision 150 OK
+sink 150 OK

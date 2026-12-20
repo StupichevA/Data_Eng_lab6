@@ -1,0 +1,6 @@
+before restart: 2026-12-20T03:31:35.171+00:00 regex-decision 75 107257297
+after restart: 2026-12-20T03:33:36.402+00:00 regex-decision 76 107256703
+downtime=120.015s
+decision_active seconds=152.063 vacancies_per_minute=59.19
+decision_elapsed seconds=272.078 vacancies_per_minute=33.08
+end_to_end seconds=273.372 vacancies_per_minute=32.92

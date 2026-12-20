@@ -1,0 +1,19 @@
+name: vacancies7manual
+services:
+  kafka:
+    extends:
+      file: compose.yaml
+      service: kafka
+    ports:
+      - "127.0.0.1:8080:8080"
+  ui:
+    image: ghcr.io/kafbat/kafka-ui:latest
+    network_mode: service:kafka
+    depends_on:
+      kafka:
+        condition: service_healthy
+    environment:
+      KAFKA_CLUSTERS_0_NAME: hw7
+      KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: "127.0.0.1:19092"
+      KAFKA_CLUSTERS_0_READONLY: "true"
+      JAVA_TOOL_OPTIONS: "-Xmx256m"

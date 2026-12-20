@@ -1,0 +1,73 @@
+2026-12-20T03:30:17.812+00:00 created vacancies partitions=1 replication=1
+2026-12-20T03:30:17.812+00:00 created answers partitions=1 replication=1
+2026-12-20T03:30:17.816+00:00 start sink 9534
+2026-12-20T03:30:17.819+00:00 start producer 9535
+%4|1797737418.380|GETPID|rdkafka#producer-1| [thrd:main]: Failed to acquire idempotence PID from broker 127.0.0.1:19092/1: Broker: Coordinator load in progress: retrying
+2026-12-20T03:30:19.070+00:00 start decision 9548
+2026-12-20T03:30:20.401+00:00 sampling
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          -               1               -               rdkafka-990a0d94-0fbf-47be-8d09-9736ab4af938 /172.20.0.1     rdkafka
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+regex-decision  vacancies       0          1               150             149             rdkafka-bc209f24-273c-4539-85c6-32df67f5e29b /172.20.0.1     rdkafka
+2026-12-20T03:30:21.844+00:00 iceberg 2 remaining 148
+2026-12-20T03:30:49.778+00:00 sampling
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          30              30              0               rdkafka-990a0d94-0fbf-47be-8d09-9736ab4af938 /172.20.0.1     rdkafka
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+regex-decision  vacancies       0          30              150             120             rdkafka-bc209f24-273c-4539-85c6-32df67f5e29b /172.20.0.1     rdkafka
+2026-12-20T03:30:51.115+00:00 iceberg 31 remaining 119
+2026-12-20T03:31:20.065+00:00 sampling
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          60              60              0               rdkafka-990a0d94-0fbf-47be-8d09-9736ab4af938 /172.20.0.1     rdkafka
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+regex-decision  vacancies       0          60              150             90              rdkafka-bc209f24-273c-4539-85c6-32df67f5e29b /172.20.0.1     rdkafka
+2026-12-20T03:31:21.357+00:00 iceberg 61 remaining 89
+2026-12-20T03:31:35.179+00:00 SIGKILL 9548 exit -9
+2026-12-20T03:31:35.235+00:00 sampling
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          75              75              0               rdkafka-990a0d94-0fbf-47be-8d09-9736ab4af938 /172.20.0.1     rdkafka
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+regex-decision  vacancies       0          75              150             75              rdkafka-bc209f24-273c-4539-85c6-32df67f5e29b /172.20.0.1     rdkafka
+2026-12-20T03:31:36.584+00:00 iceberg 75 remaining 75
+2026-12-20T03:33:20.183+00:00 sampling
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          75              75              0               rdkafka-990a0d94-0fbf-47be-8d09-9736ab4af938 /172.20.0.1     rdkafka
+Consumer group 'regex-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+regex-decision  vacancies       0          75              150             75              -               -               -
+2026-12-20T03:33:21.653+00:00 iceberg 75 remaining 75
+2026-12-20T03:33:35.194+00:00 start decision 10247
+2026-12-20T03:33:36.430+00:00 sampling
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          76              76              0               rdkafka-990a0d94-0fbf-47be-8d09-9736ab4af938 /172.20.0.1     rdkafka
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+regex-decision  vacancies       0          76              150             74              rdkafka-fda27a80-1f49-41c3-b76f-f9932336a37d /172.20.0.1     rdkafka
+2026-12-20T03:33:37.767+00:00 iceberg 77 remaining 73
+2026-12-20T03:34:05.710+00:00 sampling
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          105             105             0               rdkafka-990a0d94-0fbf-47be-8d09-9736ab4af938 /172.20.0.1     rdkafka
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+regex-decision  vacancies       0          105             150             45              rdkafka-fda27a80-1f49-41c3-b76f-f9932336a37d /172.20.0.1     rdkafka
+2026-12-20T03:34:07.086+00:00 iceberg 106 remaining 44
+2026-12-20T03:34:36.011+00:00 sampling
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          136             136             0               rdkafka-990a0d94-0fbf-47be-8d09-9736ab4af938 /172.20.0.1     rdkafka
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+regex-decision  vacancies       0          136             150             14              rdkafka-fda27a80-1f49-41c3-b76f-f9932336a37d /172.20.0.1     rdkafka
+2026-12-20T03:34:37.797+00:00 iceberg 136 remaining 14
+2026-12-20T03:34:51.280+00:00 sampling
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          150             150             0               rdkafka-990a0d94-0fbf-47be-8d09-9736ab4af938 /172.20.0.1     rdkafka
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+regex-decision  vacancies       0          150             150             0               rdkafka-fda27a80-1f49-41c3-b76f-f9932336a37d /172.20.0.1     rdkafka
+2026-12-20T03:34:52.776+00:00 iceberg 150 remaining 0
