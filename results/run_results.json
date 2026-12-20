@@ -1,0 +1,377 @@
+{
+  "bronze_rows": 229388,
+  "silver_rows": 3945,
+  "valid_rows": 1126,
+  "quality_failures": {
+    "quality_salary": 2,
+    "quality_date": 0,
+    "quality_required": 0,
+    "quality_skills": 915
+  },
+  "top10": {
+    "hw3": [
+      {
+        "stack_size": 1,
+        "skill_stack": "python",
+        "vacancy_count": 1077,
+        "median_salary": 150000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "postgresql",
+        "vacancy_count": 509,
+        "median_salary": 165000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "git",
+        "vacancy_count": 468,
+        "median_salary": 150000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "sql",
+        "vacancy_count": 351,
+        "median_salary": 152250.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "docker",
+        "vacancy_count": 314,
+        "median_salary": 174000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "django framework",
+        "vacancy_count": 300,
+        "median_salary": 140000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "linux",
+        "vacancy_count": 254,
+        "median_salary": 140000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "redis",
+        "vacancy_count": 249,
+        "median_salary": 174000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "fastapi",
+        "vacancy_count": 195,
+        "median_salary": 175000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "django",
+        "vacancy_count": 163,
+        "median_salary": 174000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "rest",
+        "vacancy_count": 138,
+        "median_salary": 174000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "rabbitmq",
+        "vacancy_count": 129,
+        "median_salary": 215000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "rest api",
+        "vacancy_count": 126,
+        "median_salary": 152250.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "javascript",
+        "vacancy_count": 109,
+        "median_salary": 100000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "flask",
+        "vacancy_count": 107,
+        "median_salary": 150000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "celery",
+        "vacancy_count": 94,
+        "median_salary": 140000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "nginx",
+        "vacancy_count": 85,
+        "median_salary": 212500.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "api",
+        "vacancy_count": 84,
+        "median_salary": 135000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "mongodb",
+        "vacancy_count": 82,
+        "median_salary": 140000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "mysql",
+        "vacancy_count": 78,
+        "median_salary": 125000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "ооп",
+        "vacancy_count": 76,
+        "median_salary": 140000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "html",
+        "vacancy_count": 64,
+        "median_salary": 100000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "backend",
+        "vacancy_count": 61,
+        "median_salary": 150000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "css",
+        "vacancy_count": 60,
+        "median_salary": 100000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "sqlalchemy",
+        "vacancy_count": 53,
+        "median_salary": 150000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "asyncio",
+        "vacancy_count": 52,
+        "median_salary": 304500.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "kubernetes",
+        "vacancy_count": 50,
+        "median_salary": 174000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "html5",
+        "vacancy_count": 48,
+        "median_salary": 69600.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "kafka",
+        "vacancy_count": 46,
+        "median_salary": 250000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "aiohttp",
+        "vacancy_count": 41,
+        "median_salary": 230000.0
+      }
+    ],
+    "threshold10": [
+      {
+        "stack_size": 1,
+        "skill_stack": "python",
+        "vacancy_count": 1077,
+        "median_salary": 150000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "postgresql",
+        "vacancy_count": 509,
+        "median_salary": 165000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "git",
+        "vacancy_count": 468,
+        "median_salary": 150000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "sql",
+        "vacancy_count": 351,
+        "median_salary": 152250.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "docker",
+        "vacancy_count": 314,
+        "median_salary": 174000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "django framework",
+        "vacancy_count": 300,
+        "median_salary": 140000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "linux",
+        "vacancy_count": 254,
+        "median_salary": 140000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "redis",
+        "vacancy_count": 249,
+        "median_salary": 174000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "fastapi",
+        "vacancy_count": 195,
+        "median_salary": 175000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "django",
+        "vacancy_count": 163,
+        "median_salary": 174000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "rest",
+        "vacancy_count": 138,
+        "median_salary": 174000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "rabbitmq",
+        "vacancy_count": 129,
+        "median_salary": 215000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "rest api",
+        "vacancy_count": 126,
+        "median_salary": 152250.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "javascript",
+        "vacancy_count": 109,
+        "median_salary": 100000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "flask",
+        "vacancy_count": 107,
+        "median_salary": 150000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "celery",
+        "vacancy_count": 94,
+        "median_salary": 140000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "nginx",
+        "vacancy_count": 85,
+        "median_salary": 212500.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "api",
+        "vacancy_count": 84,
+        "median_salary": 135000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "mongodb",
+        "vacancy_count": 82,
+        "median_salary": 140000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "mysql",
+        "vacancy_count": 78,
+        "median_salary": 125000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "ооп",
+        "vacancy_count": 76,
+        "median_salary": 140000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "html",
+        "vacancy_count": 64,
+        "median_salary": 100000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "backend",
+        "vacancy_count": 61,
+        "median_salary": 150000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "css",
+        "vacancy_count": 60,
+        "median_salary": 100000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "sqlalchemy",
+        "vacancy_count": 53,
+        "median_salary": 150000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "asyncio",
+        "vacancy_count": 52,
+        "median_salary": 304500.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "kubernetes",
+        "vacancy_count": 50,
+        "median_salary": 174000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "html5",
+        "vacancy_count": 48,
+        "median_salary": 69600.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "kafka",
+        "vacancy_count": 46,
+        "median_salary": 250000.0
+      },
+      {
+        "stack_size": 1,
+        "skill_stack": "aiohttp",
+        "vacancy_count": 41,
+        "median_salary": 230000.0
+      }
+    ]
+  }
+}

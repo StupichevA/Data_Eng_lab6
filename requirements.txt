@@ -1,0 +1,4 @@
+pyspark==3.5.3
+pyiceberg[sqlalchemy]==0.7.1
+pandas>=2.0
+jupyterlab>=4.0
