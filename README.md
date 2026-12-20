@@ -1,3 +1,3 @@
-# Отчет в файле report.md, ноутбук с кодом в pipeline_execution
+# ноутбук: spark_pairs.ipynb [ссылка](spark_pairs.ipynb)
 
-[ссылка на папку с каталогом и таблицами слоя очищенных данных и витрины](https://drive.google.com/drive/folders/1CyFLhtzn51q3TiQKFEIbqhalqFWq_RYf?usp=share_link)
+# ссылка на запись: https://drive.google.com/file/d/1tXfL2PFahhY9ZbiOqk40g6bmqG8tvzjv/view?usp=sharing

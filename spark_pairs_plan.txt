@@ -1,0 +1,24 @@
+== Physical Plan ==
+*(4) Filter (vacancy_count#28L > 30)
++- ObjectHashAggregate(keys=[skill_stack#27], functions=[count(1), percentile(salary_net#2, 0.5, 1, 0, 0, false)])
+   +- Exchange hashpartitioning(skill_stack#27, 8), ENSURE_REQUIREMENTS, [plan_id=119]
+      +- ObjectHashAggregate(keys=[skill_stack#27], functions=[partial_count(1), partial_percentile(salary_net#2, 0.5, 1, 0, 0, false)])
+         +- *(3) Project [salary_net#2, concat_ws(|, skill1#23, skill2#26) AS skill_stack#27]
+            +- *(3) Generate explode(tail#24), [salary_net#2, skill1#23], false, [skill2#26]
+               +- *(3) Project [salary_net#2, skill1#23, slice(skills#3, (pos#22 + 2), size(skills#3, false)) AS tail#24]
+                  +- *(3) Filter ((size(slice(skills#3, (pos#22 + 2), size(skills#3, false)), false) > 0) AND isnotnull(slice(skills#3, (pos#22 + 2), size(skills#3, false))))
+                     +- *(3) Generate posexplode(skills#3), [skills#3, salary_net#2], false, [pos#22, skill1#23]
+                        +- *(3) Project [skills#3, salary_net#2]
+                           +- *(3) Filter ((rn#8 = 1) AND ((size(skills#3, false) > 0) AND isnotnull(skills#3)))
+                              +- Window [row_number() windowspecdefinition(vacancy_id#0, published_at#1 DESC NULLS LAST, salary_net#2 DESC NULLS LAST, skills#3 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS rn#8], [vacancy_id#0], [published_at#1 DESC NULLS LAST, salary_net#2 DESC NULLS LAST, skills#3 ASC NULLS FIRST]
+                                 +- WindowGroupLimit [vacancy_id#0], [published_at#1 DESC NULLS LAST, salary_net#2 DESC NULLS LAST, skills#3 ASC NULLS FIRST], row_number(), 1, Final
+                                    +- *(2) Sort [vacancy_id#0 ASC NULLS FIRST, published_at#1 DESC NULLS LAST, salary_net#2 DESC NULLS LAST, skills#3 ASC NULLS FIRST], false, 0
+                                       +- Exchange hashpartitioning(vacancy_id#0, 8), ENSURE_REQUIREMENTS, [plan_id=103]
+                                          +- WindowGroupLimit [vacancy_id#0], [published_at#1 DESC NULLS LAST, salary_net#2 DESC NULLS LAST, skills#3 ASC NULLS FIRST], row_number(), 1, Partial
+                                             +- *(1) Sort [vacancy_id#0 ASC NULLS FIRST, published_at#1 DESC NULLS LAST, salary_net#2 DESC NULLS LAST, skills#3 ASC NULLS FIRST], false, 0
+                                                +- *(1) Project [vacancy_id#0, published_at#1, salary_net#2, skills#3]
+                                                   +- *(1) Filter ((((((isnotnull(quality_required#4) AND isnotnull(quality_date#5)) AND isnotnull(quality_skills#6)) AND quality_required#4) AND quality_date#5) AND quality_skills#6) AND isnotnull(salary_net#2))
+                                                      +- *(1) ColumnarToRow
+                                                         +- FileScan parquet [vacancy_id#0,published_at#1,salary_net#2,skills#3,quality_required#4,quality_date#5,quality_skills#6] Batched: true, DataFilters: [isnotnull(quality_required#4), isnotnull(quality_date#5), isnotnull(quality_skills#6), quality_required#4, quality_date#5, quality_skills#6, isnotnull(salary_net#2)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/Users/stupichev/data_engeneering_lab6/iceberg_warehouse/silver/vacancies/data/publication_month=2023-12/00000-7-643974ba-3e06-45c8-a6e1-7e36bffc6676-0-00010.parquet, file:/Users/stupichev/data_engeneering_lab6/iceberg_warehouse/silver/vacancies/data/publication_month=2024-01/00000-7-643974ba-3e06-45c8-a6e1-7e36bffc6676-0-00003.parquet, file:/Users/stupichev/data_engeneering_lab6/iceberg_warehouse/silver/vacancies/data/publication_month=2024-02/00000-7-643974b..., PartitionFilters: [], PushedFilters: [IsNotNull(quality_required), IsNotNull(quality_date), IsNotNull(quality_skills), EqualTo(quality_required,true), EqualTo(quality_date,true), EqualTo(quality_skills,true), IsNotNull(salary_net)], ReadSchema: struct<vacancy_id:string,published_at:date,salary_net:double,skills:array<string>,quality_required:boolean,quality_date:boolean,quality_skills:boolean>
+
+
