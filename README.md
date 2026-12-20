@@ -1,3 +1,3 @@
-# ДЗ № 7
+# ДЗ № 8
 
-[Readme lab7](hw7/README.md) · [Отчёт lab7](hw7/report.md)
+[Ноутбук с заданием](hw8.ipynb)
